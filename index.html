@@ -385,30 +385,6 @@ return;
 const carName=document.getElementById("diagCar").selectedOptions[0].textContent;
 const carTechnicalInfo=carData[car] || "اطلاعات فنی این خودرو ثبت نشده است.";
 
-const diagnosisInfo={
-"engine":{
-level:"متوسط",
-cause:"احتمال اختلال در سیستم سوخت‌رسانی، جرقه یا سنسورهای موتور",
-action:"بررسی چراغ چک، اتصالات و شمع‌ها؛ سپس دیاگ تخصصی"
-},
-"overheating":{
-level:"خطرناک",
-cause:"احتمال کمبود مایع خنک‌کننده، خرابی فن یا ترموستات",
-action:"در محل امن توقف کنید، موتور را خاموش کنید و تا خنک شدن کامل درِ رادیاتور را باز نکنید."
-},
-"brake":{
-level:"بسیار خطرناک",
-cause:"احتمال اختلال در سیستم ترمز یا کاهش روغن ترمز",
-action:"رانندگی را ادامه ندهید و از امداد خودرو کمک بگیرید."
-},
-"battery":{
-level:"متوسط",
-cause:"احتمال ضعف باتری، دینام یا اتصالات برق",
-action:"ولتاژ باتری و اتصالات آن بررسی شود."
-}
-};
-
-
 
 const diagnosisInfo={
 start:{
